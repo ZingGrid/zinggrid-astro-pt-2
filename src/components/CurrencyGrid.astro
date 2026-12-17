@@ -42,6 +42,8 @@ const CURRENCIES = Object.keys(CURRENCY_MAP);
 
 <!-- Modify zing-grid data through API -->
 <zing-grid
+  data-fancy-grid
+  theme={theme}
   column-drag
   column-drag-action='reorder'
   data={data}
@@ -114,13 +116,6 @@ const CURRENCIES = Object.keys(CURRENCY_MAP);
 </style>
 
 <script>
-  // @ts-nocheck
-  const QUERY = 'zing-grid[data-fancy-grid]';
-  let currencyGrids = [...document.querySelectorAll(QUERY)];
-  document.addEventListener('theme-picker-change', (e) => {
-    let theme = e.detail.theme;
-    currencyGrids.forEach((grid) => {
-      grid.setAttribute('theme', theme);
-    });
-  });
+  import { initGridThemes } from '../scripts/theme.js';
+  initGridThemes();
 </script>

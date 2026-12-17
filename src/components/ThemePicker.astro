@@ -11,17 +11,6 @@
 </label>
 
 <script>
-  // @ts-nocheck
-  const QUERY = '[data-theme-picker]>select';
-  let pickers = [...document.querySelectorAll(QUERY)];
-  pickers.forEach((picker) => {
-    picker.addEventListener('change', (e) => {
-      picker.dispatchEvent(new CustomEvent('theme-picker-change', {
-        bubbles: true,
-        detail: {
-          theme: picker.value
-        }
-      }));
-    });
-  });
+  import { initThemePickers } from '../scripts/theme.js';
+  initThemePickers();
 </script>
