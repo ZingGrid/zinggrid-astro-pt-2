@@ -8,7 +8,7 @@ Source code for blog post: [Adding ZingGrid to Your Astro Site The Easy Way - Pa
 
 ### Prerequisites
 
-- [Node.js](https://nodejs.org/) v18.17.1 or later (v20.3.0+ recommended)
+- [Node.js](https://nodejs.org/) v22.23.4 or later (`nvm use` picks it up from `.nvmrc`)
 - npm (included with Node.js)
 
 ### Install
